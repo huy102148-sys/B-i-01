@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luxury Profile</title>
+    <link rel="stylesheet" href="05-form-profile-settings.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div class="page-wrapper">
+      <main class="form-container">
+        <header>
+          <h1>Profile Settings</h1>
+          <p>Refined account management</p>
+        </header>
+
+        <form>
+          <section>
+            <h2>Account</h2>
+            <div class="field">
+              <label for="fullName">Full Name</label>
+              <input id="fullName" type="text" placeholder="E.g. Alexander Rose" />
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" type="email" placeholder="contact@luxury.com" />
+            </div>
+            <div class="field">
+              <label for="language">Language</label>
+              <select id="language">
+                <option>English</option>
+                <option>Vietnamese</option>
+                <option>Japanese</option>
+              </select>
+            </div>
+          </section>
+
+          <section>
+            <h2>Preferences</h2>
+            <div class="checkbox-group">
+              <label class="checkbox-container">
+                <input type="checkbox" checked />
+                <span class="checkmark"></span> Email notifications
+              </label>
+              <label class="checkbox-container">
+                <input type="checkbox" />
+                <span class="checkmark"></span> Marketing updates
+              </label>
+            </div>
+            <div class="field">
+              <label for="theme">Theme</label>
+              <select id="theme">
+                <option>Light</option>
+                <option>Dark</option>
+                <option>System</option>
+              </select>
+            </div>
+          </section>
+
+          <section>
+            <h2>Security</h2>
+            <div class="btn-group-inline">
+              <button type="button" class="btn-secondary">Change Password</button>
+              <button type="button" class="btn-secondary">Enable 2FA</button>
+            </div>
+          </section>
+
+          <footer class="form-actions">
+            <button type="submit" class="btn-primary">Save Changes</button>
+            <button type="button" class="btn-ghost">Cancel</button>
+          </footer>
+        </form>
+      </main>
+      <aside class="image-sidebar"></aside>
+    </div>
+  </body>
+</html>

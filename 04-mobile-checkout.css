@@ -1,0 +1,194 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap');
+
+:root {
+  
+  --primary: #10b981;         
+  --primary-soft: #ecfdf5;    
+  --secondary: #059669;
+  --text-dark: #064e3b;       
+  --text-light: #6b7280;
+  
+  --bg: #f0fdf4;              
+  --card: #ffffff;
+  --border: #d1fae5;
+  --radius-lg: 20px;
+  --radius-md: 12px;
+  --font: 'Plus Jakarta Sans', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font);
+  background-color: var(--bg);
+  background-image: 
+    radial-gradient(at 100% 0%, rgba(16, 185, 129, 0.1) 0px, transparent 50%),
+    radial-gradient(at 0% 100%, rgba(5, 150, 105, 0.05) 0px, transparent 50%);
+  color: var(--text-dark);
+  line-height: 1.5;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+ 
+  background: var(--primary);
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.2);
+}
+
+header h1 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: white; }
+
+header a {
+  color: #d1fae5;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+header a:hover {
+  color: white;
+}
+
+main {
+  flex: 1;
+  padding: 20px;
+  max-width: 600px;
+  margin: 0 auto;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+section {
+  background: var(--card);
+  padding: 20px;
+  border-radius: var(--radius-lg);
+  box-shadow: 0 4px 20px rgba(6, 78, 59, 0.05);
+  border: 1px solid var(--border);
+}
+
+h2 {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: var(--secondary);
+}
+
+section button[type="button"] {
+  margin-top: 10px;
+  background: var(--primary-soft);
+  color: var(--secondary);
+  border: 1px solid var(--border);
+  padding: 8px 16px;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: 0.2s;
+}
+
+section button[type="button"]:hover {
+  background: var(--border);
+}
+
+article {
+  display: flex;
+  flex-direction: column;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+article:last-child {
+  border-bottom: none;
+}
+
+label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: 0.2s;
+  font-weight: 500;
+}
+
+label:has(input:checked) {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+  color: var(--secondary);
+}
+
+input[type="radio"] {
+  accent-color: var(--primary);
+}
+
+footer {
+  background: var(--card);
+  padding: 24px 20px 40px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 600px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+footer p {
+  font-size: 1.25rem;
+  font-weight: 700;
+  display: flex;
+  justify-content: space-between;
+}
+
+footer p::before {
+  content: "Total Amount";
+  color: var(--text-light);
+  font-weight: 400;
+}
+
+footer button {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 16px;
+  border-radius: var(--radius-md);
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 10px 20px rgba(16, 185, 129, 0.2);
+  transition: 0.3s;
+}
+
+footer button:hover {
+  background: var(--secondary);
+  transform: translateY(-2px);
+}
+
+@media (min-width: 768px) {
+  body {
+    padding: 40px 0;
+  }
+  
+  main, footer {
+    border-radius: var(--radius-lg);
+  }
+}

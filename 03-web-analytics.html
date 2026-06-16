@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exercise 03 - Web Analytics</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="03-web-analytics.css">
+  </head>
+  <body>
+    <header>
+      <h1>Shop Metrics Pro</h1> <button type="button">Export Data</button>
+    </header>
+
+    <main>
+      <aside>
+        <h2>Filters</h2>
+        <form>
+          <label for="range">Date Range</label>
+          <select id="range">
+            <option>Last 7 days</option>
+            <option>Last 30 days</option>
+            <option>Last 90 days</option>
+          </select>
+
+          <label for="channel">Channel</label>
+          <select id="channel">
+            <option>All channels</option>
+            <option>Organic</option>
+            <option>Paid Search</option>
+            <option>Social Media</option>
+          </select>
+        </form>
+      </aside>
+
+      <section>
+        <h2>Key Metrics</h2>
+        <div class="metrics-container">
+          <article>
+            <h3>Total Visitors</h3>
+            <p>42,100</p>
+          </article>
+          <article>
+            <h3>Conversion</h3>
+            <p>3.8%</p>
+          </article>
+          <article>
+            <h3>Bounce Rate</h3>
+            <p>28%</p>
+          </article>
+        </div>
+      </section>
+
+      <section>
+        <h2>Top Selling Pages</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Page Path</th>
+              <th>Views</th>
+              <th>Conv. Rate</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>/homepage-spring-sale</td>
+              <td>18,400</td>
+              <td><strong>4.2%</strong></td>
+            </tr>
+            <tr>
+              <td>/products/jewelry-limited</td>
+              <td>8,120</td>
+              <td><strong>6.1%</strong></td>
+            </tr>
+            <tr>
+              <td>/blog/fashion-trends-2026</td>
+              <td>5,900</td>
+              <td><strong>1.9%</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </body>
+</html>

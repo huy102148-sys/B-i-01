@@ -1,0 +1,346 @@
+
+:root {
+    
+    --primary: #FF5A5F;    
+    --secondary: #00A699;  
+    --text-dark: #222222;
+    --text-light: #717171;
+    --bg-color: #F7F7F7;
+    --card-bg: #FFFFFF;
+    
+   
+    --font-main: 'Poppins', sans-serif;
+    --radius-sm: 8px;
+    --radius-md: 16px;
+    --shadow: 0 4px 12px rgba(0,0,0,0.08);
+    --spacing: 20px;
+  }
+  
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: var(--font-main);
+    background-color: var(--bg-color);
+    color: var(--text-dark);
+    line-height: 1.5;
+  
+    padding-bottom: 80px; 
+  }
+  
+  a {
+    text-decoration: none;
+    color: inherit;
+    transition: 0.3s;
+  }
+  
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 var(--spacing);
+  }
+  
+  .app-header {
+    background-color: var(--card-bg);
+    padding: 15px var(--spacing);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.03);
+  }
+  
+  .logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+  }
+  
+  .logo .accent {
+    color: var(--primary);
+  }
+  
+  .btn-search {
+    background-color: #143353;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--text-light);
+    font-family: var(--font-main);
+    font-size: 0.9rem;
+    cursor: pointer;
+  }
+  
+  .welcome-banner {
+    margin-top: var(--spacing);
+    margin-bottom: 30px;
+    border-radius: var(--radius-md);
+   
+    background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.5)), 
+                      url('https://mia.vn/media/uploads/blog-du-lich/du-lich-bien-viet-nam-01-1718670984.jpeg');
+    background-size: cover;
+    background-position: center;
+    color: rgb(237, 243, 244);
+    padding: 40px 20px;
+    text-align: center;
+  }
+  
+  .welcome-banner h2 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+  }
+  
+  .welcome-banner p {
+    opacity: 0.9;
+    font-weight: 400;
+    margin-bottom: 20px;
+  }
+  
+  .btn-cta {
+    background-color: var(--primary);
+    color: rgb(244, 249, 250);
+    border: none;
+    padding: 12px 24px;
+    border-radius: var(--radius-sm);
+    font-family: var(--font-main);
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+  }
+  
+  .btn-cta:hover {
+    background-color: #e04a4e;
+  }
+  
+  .section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing);
+  }
+  
+  .section-header h2 {
+    font-size: 1.3rem;
+    font-weight: 600;
+  }
+  
+  .see-all {
+    color: var(--secondary);
+    font-size: 0.9rem;
+    font-weight: 500;
+  }
+  
+  .places-grid {
+    display: grid;
+    gap: var(--spacing);
+    grid-template-columns: 1fr;
+  }
+  
+  .place-card {
+    background-color: var(--card-bg);
+    border-radius: var(--radius-md);
+    overflow: hidden; 
+    box-shadow: var(--shadow);
+    transition: transform 0.3s ease;
+  }
+  
+  .place-card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .place-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover; 
+  }
+  
+  .place-info {
+    padding: 15px;
+  }
+  
+  .place-info h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 5px;
+  }
+  
+  .place-info p {
+    color: var(--text-light);
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+  }
+  
+  .card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #eee;
+    padding-top: 10px;
+  }
+  
+  .price {
+    font-weight: 600;
+    color: var(--secondary);
+    font-size: 1rem;
+  }
+  
+  .btn-view {
+    background: transparent;
+    border: 1px solid #ddd;
+    color: var(--text-dark);
+    padding: 6px 16px;
+    border-radius: 15px;
+    font-family: var(--font-main);
+    font-weight: 500;
+    font-size: 0.8rem;
+    cursor: pointer;
+  }
+  
+  .btn-view:hover {
+    background-color: var(--text-dark);
+    color: white;
+    border-color: var(--text-dark);
+  }
+  
+  
+  .bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: var(--card-bg);
+    display: flex;
+    justify-content: space-around;
+    padding: 10px 0 15px 0; 
+    border-top: 1px solid #eee;
+    box-shadow: 0 -2px 10px rgba(0,0,0,0.05);
+    z-index: 1000;
+  }
+  
+  .nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 0.75rem;
+    color: var(--text-light);
+    gap: 4px;
+  }
+  
+  .nav-item.active {
+    color: var(--primary);
+    font-weight: 600;
+  }
+  
+  @media (max-width: 375px) {
+    .btn-search {
+      padding: 10px;
+    }
+    .btn-search svg { margin: 0; }
+    .btn-search { font-size: 0; } 
+  }
+  @media (min-width: 600px) {
+    .places-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  
+  
+  @media (min-width: 1024px) {
+    body {
+      padding-bottom: 0; 
+    }
+  
+    .container {
+      padding: 0 50px;
+    }
+  
+    .app-header {
+      padding: 20px 50px;
+    }
+  
+    .bottom-nav {
+      display: none;
+    }
+  
+    
+    .places-grid {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+    }
+  
+    .welcome-banner {
+      padding: 60px;
+    }
+    
+    .welcome-banner h2 {
+      font-size: 2.5rem;
+    }
+  }
+  
+.bottom-nav {
+    position: fixed;    
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-top: 1px solid #eeeeee;
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+    z-index: 1000;      
+  }
+ 
+  .nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: #8e8e8e;     
+    transition: 0.3s;
+    flex: 1;
+  }
+  
+  
+  .nav-item i {
+    font-size: 1.4rem;
+    margin-bottom: 4px;
+  }
+  
+ 
+  .nav-item span {
+    font-size: 0.7rem;
+    font-weight: 500;
+  }
+  
+  .nav-item.active {
+    color: #FF5A5F;    
+  }
+  
+  .nav-item:hover {
+    color: #FF5A5F;
+  }
+  
+  body {
+    padding-bottom: 80px; 
+  }
+  
+  @media (min-width: 1024px) {
+    .bottom-nav {
+      max-width: 400px;  
+      left: 50%;
+      transform: translateX(-50%);
+      bottom: 20px;     
+      border-radius: 35px;
+      border: 1px solid #ddd;
+      height: 65px;
+    }
+  }

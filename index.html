@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Danh mục kết quả - Gợi ý bản mẫu</title>
+    <style>
+      :root {
+        --border-color: #d1d5db;
+        --text-main: #111827;
+        --text-muted: #6b7280;
+        --link-hover: #000000;
+      }
+
+      body {
+        font-family: "Times New Roman", Times, serif; /* Hoặc 'Inter', sans-serif nếu muốn hiện đại hơn */
+        line-height: 1.6;
+        color: var(--text-main);
+        background-color: #ffffff;
+        margin: 0;
+        padding: 40px 20px;
+      }
+
+      .wrapper {
+        max-width: 800px;
+        margin: 0 auto;
+      }
+
+      h1 {
+        font-size: 1.5rem;
+        font-weight: 600;
+        letter-spacing: -0.02em;
+        margin-bottom: 1rem;
+        text-transform: uppercase;
+        border-bottom: 1px solid var(--border-color);
+        padding-bottom: 0.5rem;
+      }
+
+      .description {
+        font-style: italic;
+        color: var(--text-muted);
+        margin-bottom: 2rem;
+      }
+
+      .demo-list {
+        list-style: none;
+        padding: 0;
+        margin: 2rem 0;
+        border-top: 1px solid var(--border-color);
+      }
+
+      .demo-list li {
+        border-bottom: 1px solid var(--border-color);
+      }
+
+      .demo-list a {
+        display: block;
+        padding: 12px 0;
+        text-decoration: none;
+        color: var(--text-main);
+        transition: padding-left 0.3s ease;
+      }
+
+      .demo-list a:hover {
+        color: var(--link-hover);
+        padding-left: 10px;
+        font-weight: bold;
+      }
+
+      .footer-note {
+        font-size: 0.85rem;
+        color: var(--text-muted);
+        margin-top: 3rem;
+      }
+
+      /* Loại bỏ Grid phức tạp để giữ sự tối giản */
+      .grid-simple {
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrapper">
+      <section class="grid-simple">
+        <h1>Suggested Decorated Results</h1>
+        <p class="description">
+          Tài liệu tham khảo về cấu trúc giao diện (UI hierarchy) và chiến lược sử dụng màu sắc dành cho bà tập lớn thuyết trình.
+        </p>
+
+        <ul class="demo-list">
+          <li><a href="01-mobile-home.html">01. Mobile Home Demo</a></li>
+          <li><a href="02-tablet-leaning.html">02. Tablet Learning Dashboard Demo</a></li>
+          <li><a href="03-web-analytics.html">03. Web Analytics Demo</a></li>
+          <li><a href="04-mobile-checkout.html">04. Mobile Checkout Demo</a></li>
+          <li><a href="05-form-profile-settings.html">05. Profile Settings Form Demo</a></li>
+        </ul>
+
+        <p class="footer-note">
+          Lưu ý: Phần này chỉ là nghịch, nhóm em vẫn chưa thống nhất dự án cụ thể
+        </p>
+      </section>
+    </main>
+  </body>
+</html>

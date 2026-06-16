@@ -1,0 +1,123 @@
+
+:root {
+    --primary-gold: #c5a059;
+    --dark-bg: #f1e9e9;
+    --light-bg: #f9fbf2;
+    --text-main: #fdfafa;
+    --text-muted: #e1dbdb;
+    --font-serif: 'Playfair Display', serif;
+    --font-sans: 'Inter', sans-serif;
+    --spacing: 20px;
+    --transition: all 0.3s ease;
+  }
+  
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--light-bg);
+    color: var(--text-main);
+    line-height: 1.6;
+    background-image: url('https://images.unsplash.com/photo-1550684376-efcbd6e3f031?auto=format&fit=crop&q=80&w=2000'); /* Subtle luxury texture */
+    background-size: cover;
+    background-attachment: fixed;
+  }
+  
+  header {
+    padding: 40px var(--spacing);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(197, 160, 89, 0.2);
+    background: rgba(12, 2, 2, 0.8);
+    backdrop-filter: blur(10px);
+  }
+  
+  h1 {
+    font-family: var(--font-serif);
+    font-weight: 400;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-size: 1.5rem;
+  }
+  
+  button {
+    padding: 10px 24px;
+    border: 1px solid var(--primary-gold);
+    background: transparent;
+    color: var(--primary-gold);
+    cursor: pointer;
+    transition: var(--transition);
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+  }
+  
+  button:hover {
+    background: var(--primary-gold);
+    color: white;
+  }
+  
+  main {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 var(--spacing);
+    display: grid;
+    gap: 40px;
+  }
+  
+  h2 {
+    font-family: var(--font-serif);
+    margin-bottom: 20px;
+    font-size: 1.2rem;
+    border-left: 3px solid var(--primary-gold);
+    padding-left: 15px;
+  }
+  
+  section article {
+    background: rgb(56, 2, 2);
+    padding: 30px;
+    margin-bottom: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    border: 1px solid #111010;
+    transition: var(--transition);
+  }
+  
+  section article:hover {
+    transform: translateY(-5px);
+    border-color: var(--primary-gold);
+  }
+  
+  ul {
+    list-style: none;
+  }
+  
+  ul li {
+    padding: 15px 0;
+    border-bottom: 1px dashed #141414;
+    color: var(--text-muted);
+  }
+  
+  @media (min-width: 768px) {
+    main {
+      grid-template-columns: 1fr 1fr;
+    }
+    
+    section:nth-child(1) {
+      grid-column: span 2;
+    }
+  }
+  
+  @media (min-width: 1024px) {
+    main {
+      grid-template-columns: 2fr 1fr;
+    }
+    
+    section:nth-child(2) {
+      grid-row: span 2;
+    }
+  }
